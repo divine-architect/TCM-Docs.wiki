@@ -20,7 +20,7 @@ The calculus sub-command has 3 slash commands under it.
 TCM uses the [sympy](https://www.sympy.org/en/index.html) library for calculus computation, the following functions support trigonometric functions as well. 
 All trig functions are the same except `cosec` which must be specified as `csc`
 
-- `/calculus differentiation` - It takes in 2 inputs, the first one being the function you want to find the derivative of and the second is with respect to what variable do you want to differentiate. **Supported variables are: x,y,z,a,b,c,s,p,q,r [bot in small and caps].** 
+- `/calculus differentiation` - It takes in 2 inputs, the first one being the function you want to find the derivative of and the second is with respect to what variable do you want to differentiate. **Supported variables are: x,y,z,a,b,c,s,p,q,r [both in small and caps].** 
 - `/calculus integrate` - It takes in 2 inputs as well., the first one is the function you want to find the integral of and the second one is the the variable with respect to which you'll integrate. This is, quite obviously, indefinite integration.
 - `/calculus integrate_finite` - It takes in 4 arguments, the function, the `wrt(with respect to)` variable and the limits, the variables `lim1` and `lim2` being limits one and two respectively.
 
