@@ -17,7 +17,7 @@ The bot is divided into 5 sub-commands, namely:
 
 ### Calculus
 The calculus sub-command has 3 slash commands under it.
-TMC uses the [sympy](https://www.sympy.org/en/index.html) library for calculus computation, the following functions support trigonometric functions as well. 
+TCM uses the [sympy](https://www.sympy.org/en/index.html) library for calculus computation, the following functions support trigonometric functions as well. 
 All trig functions are the same except `cosec` which must be specified as `csc`
 
 - `/calculus differentiation` - It takes in 2 inputs, the first one being the function you want to find the derivative of and the second is with respect to what variable do you want to differentiate. **Supported variables are: x,y,z,a,b,c,s,p,q,r [bot in small and caps].** 
