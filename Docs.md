@@ -75,12 +75,20 @@ It takes in 3 input, the value, the unit from which you are converting and the u
 ### Processing
 A sub-command for processing functions like ocr and code execution
 
-`/processing ocr` - Takes in the URL of the image and outputs the text in the image, currently only supports text and not mathematical notations like square roots, etc.
+- `/processing ocr` - Takes in the URL of the image and outputs the text in the image, currently only supports text and not mathematical notations like square roots, etc.
 
-`/processing code_exec` - Uses the `pyston` API wrapper, learn more about it [here](https://github.com/shhivv/pyston). Takes in 2 arguments, one is the language in which you want to code in, the second is the code which you want to execute, no need to import headers libraries like stdio.h in C/C++.
+- `/processing code_exec` - Uses the `pyston` API wrapper, learn more about it [here](https://github.com/shhivv/pyston). Takes in 2 arguments, one is the language in which you want to code in, the second is the code which you want to execute, no need to import headers libraries like stdio.h in C/C++.
 Multi-line support is yet to be added for indentation sensitive languages like Python.
 
-`/processing screenshot` - Uses the [pyppeteer](https://pypi.org/project/pyppeteer/) library for screenshot website, takes a `https://` URL as input.
+- `/processing screenshot` - Uses the [pyppeteer](https://pypi.org/project/pyppeteer/) library for screenshot website, takes a `https://` URL as input.
 
 ### Generation
+A sub-command for generative models. I used an API for gpt-j 6B and code_gen 6B for code generation. It is also a paid API limited to 200 tokens per request. If you wish to see more of generative AI, please do consider supporting the Bot's Patreon!
 
+- `/generation complete` - Completes any given text using gpt-j 6B model. I'm not responsible for what this model generates as it is not fin-tuned to produce `sfw` content.
+
+- `/generation code_gen1 - Generate code from some existing code, mostly trained on Python.
+
+## Support
+If you liked the bot and its functionalities, please do consider subscribing to the TCM Patreon: 
+For tech-support open an issue in this repo or join the support server: https://discord.gg/7buxasBDvc
