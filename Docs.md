@@ -87,7 +87,7 @@ A sub-command for generative models. I used an API for gpt-j 6B and code_gen 6B 
 
 - `/generation complete` - Completes any given text using gpt-j 6B model. I'm not responsible for what this model generates as it is not fin-tuned to produce `sfw` content.
 
-- `/generation code_gen1 - Generate code from some existing code, mostly trained on Python.
+- `/generation code_gen` - Generate code from some existing code, mostly trained on Python.
 
 ## Support
 If you liked the bot and its functionalities, please do consider subscribing to the TCM Patreon: 
