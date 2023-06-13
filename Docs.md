@@ -10,7 +10,7 @@ It is aimed at technology and engineering based communities/servers. It consists
 ## Command division
 The bot is divided into 5 sub-commands, namely:
 - `calculus`
-- `math`
+- `maths`
 - `utility`
 - `processing`
 - `generation`
@@ -24,16 +24,16 @@ All trig functions are the same except `cosec` which must be specified as `csc`
 - `/calculus integrate` - It takes in 2 inputs as well., the first one is the function you want to find the integral of and the second one is the the variable with respect to which you'll integrate. This is, quite obviously, indefinite integration.
 - `/calculus integrate_finite` - It takes in 4 arguments, the function, the `wrt(with respect to)` variable and the limits, the variables `lim1` and `lim2` being limits one and two respectively.
 
-### Math
+### Maths
 The math function utilizes a bunch of Python packages and libraries, a few of them are [numpy](https://numpy.org/), [mathparse](https://github.com/gunthercox/mathparse), [hashlib](https://docs.python.org/3/library/hashlib.html), [matplotlib](https://matplotlib.org/).
 
-- `/math evaluate` - It takes in a simple arithmetic expression for an input, you can use the usual notation like `(2 + 5) * 6` for example. *Remember to leave a single space gap after each element of the expression.* It does **not** use the `eval` function, it instead uses a parser. \
+- `/maths evaluate` - It takes in a simple arithmetic expression for an input, you can use the usual notation like `(2 + 5) * 6` for example. *Remember to leave a single space gap after each element of the expression.* It does **not** use the `eval` function, it instead uses a parser. \
 **BETA: You can enter nlp input into this parser as well, though this is still in a testing phase. e.g. `five plus four` or `seventeen times four`. Read the mathparser package docs to know more**
-- `/math graph` - It takes in a function with x,y variables as an input. It uses matplotlib to plot the graph. Since the library uses `numpy` to evaluate the function, functions like `log`, and other trigonometric functions won't work as usual. You need to mention the numpy equivalent of such functions:
+- `/maths graph` - It takes in a function with x,y variables as an input. It uses matplotlib to plot the graph. Since the library uses `numpy` to evaluate the function, functions like `log`, and other trigonometric functions won't work as usual. You need to mention the numpy equivalent of such functions:
 `np.log(x)`, `np.sin(x)` [reference](https://numpy.org/doc/stable/reference/routines.math.html), etc. The functions must be in the variable `x`.
-- `/math average` - Takes in input a set of integers seprated by a single space and returns the set's average. e.g. ` 1 2 3 ` output: `2.0` 
-- `/math quadratic` - Solves quadratic equations by taking `a`,`b`,`c` variables as the input.
-- `/math hash` - Hashes a given string using the following  algorithms: `md5`, `sha1`, `sha256`, `sha512`. It takes in two inputs, the algorithm and the string itself to hash. Refer to the hashlib library docs to know more about hash algorithms.
+- `/maths average` - Takes in input a set of integers seprated by a single space and returns the set's average. e.g. ` 1 2 3 ` output: `2.0` 
+- `/maths quadratic` - Solves quadratic equations by taking `a`,`b`,`c` variables as the input.
+- `/maths hash` - Hashes a given string using the following  algorithms: `md5`, `sha1`, `sha256`, `sha512`. It takes in two inputs, the algorithm and the string itself to hash. Refer to the hashlib library docs to know more about hash algorithms.
 
 ### Utility
 The utility functions refer to general utilities like conversion of units, conversion of integers from decimal to binary, i.e. changing of bases etc.
