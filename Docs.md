@@ -50,11 +50,8 @@ The utility functions refer to general utilities like conversion of units, conve
 `g`,
 `mg`,
 `lb`,
-`oz`,
-`celsius`,
-`fahrenheit`,
-`kelvin` 
-It takes in 3 input, the value, the unit from which you are converting and the unit to which you're converting.
+`oz`
+It takes in 3 input, the value, the unit from which you are converting and the unit to which you're converting. More units will be added!
 
 - `/utility decimal_to_binary`: This function takes a decimal number as input and converts it to its binary representation. It returns an embed message displaying the decimal number and its corresponding binary representation.
 
